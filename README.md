@@ -1,44 +1,55 @@
 # ZXAMD
 
-### L'émulation, optimisée pour AMD.
+![Status](https://img.shields.io/badge/status-exp%C3%A9rimental-6f42c1)
 
-ZXAMD est un projet expérimental consacré à l'émulation et à l'optimisation des performances graphiques sur PC, avec une attention particulière portée aux GPU AMD Radeon.
+L'émulation, optimisée pour AMD.
 
-Son objectif est d'explorer des optimisations avancées de gestion mémoire, de rendu graphique et de traitement des shaders afin d'exploiter au mieux les capacités matérielles des cartes graphiques AMD.
+ZXAMD est un projet expérimental.
 
-**Le projet est actuellement en développement.**
+Il traite l'émulation et l'optimisation des performances graphiques sur PC, avec une attention portée aux GPU AMD Radeon.
 
----
+Son objectif est d'explorer des optimisations de gestion mémoire, de rendu graphique et de traitement des shaders.
 
-## 🎯 Objectifs du projet
+Le projet est actuellement en développement.
 
-ZXAMD explore plusieurs axes d'optimisation :
+## Présentation
 
-- **Gestion mémoire :** réduire les copies inutiles et améliorer les transferts de données.
-- **In-Place Memory :** étudier l'utilisation directe des ressources mémoire lorsque l'architecture le permet.
-- **GPU Rendering :** optimiser le traitement et la préparation des ressources graphiques.
-- **Shaders :** améliorer leur compilation, leur gestion et leur mise en cache.
-- **Direct3D :** optimiser les interactions entre le moteur, le CPU et le GPU.
-- **AMD Optimization :** exploiter les capacités spécifiques des GPU Radeon.
+ZXAMD porte un intérêt pour l'émulation et l'optimisation des performances graphiques sur PC.
 
-## ⚙️ Configuration de développement
+L'attention est portée aux GPU AMD Radeon.
 
-Configuration matérielle principale utilisée pour le développement et les tests :
+Les axes principaux concernent :
+
+- la gestion mémoire ;
+- le rendu graphique ;
+- le traitement des shaders.
+
+## Objectifs techniques
+
+- Optimisation de la mémoire.
+- Utilisation in place des mémoires.
+- Gestion des ressources GPU.
+- Optimisation des shaders.
+- Synchronisation CPU/GPU.
+- Optimisations spécifiques AMD.
+
+## Configuration de développement
 
 | Composant | Configuration |
-|---|---|
+| --- | --- |
 | Processeur | AMD Ryzen 5 7600X |
 | Carte graphique | AMD Radeon RX 9060 XT 16 Go |
 | Mémoire vive | 32 Go DDR5-6000 |
-| Stockage | SSD NVMe 2 To |
 | Système | Windows 11 Pro |
 
-Cette configuration constitue la plateforme de référence du projet, et non une configuration minimale obligatoire.
+La configuration ci-dessus constitue la plateforme de référence du projet. Elle n'est pas une configuration minimale.
 
-## 🚀 Axes de développement
+## État du développement
+
+Le projet est en développement actif.
 
 | Domaine | État |
-|---|---|
+| --- | --- |
 | Optimisation mémoire | En développement |
 | In-Place Memory | Expérimental |
 | Gestion des ressources GPU | À approfondir |
@@ -47,43 +58,23 @@ Cette configuration constitue la plateforme de référence du projet, et non une
 | Monitoring des performances | À développer |
 | ZXAMD Launcher | Prévu |
 
-## 🗺️ Feuille de route
+Les fonctionnalités expérimentales sont en cours de développement.
+
+Les fonctionnalités prévues sont listées dans la feuille de route.
+
+Aucune fonctionnalité expérimentale n'est présentée comme opérationnelle.
+
+## Feuille de route
 
 - [ ] Stabiliser la gestion mémoire.
 - [ ] Finaliser les optimisations In-Place.
 - [ ] Réduire les transferts mémoire inutiles.
 - [ ] Étudier les optimisations spécifiques AMD.
-- [ ] Améliorer la gestion des shaders.
 - [ ] Optimiser le pipeline de rendu.
-- [ ] Développer ZXAMD Launcher.
-- [ ] Effectuer des benchmarks reproductibles.
-- [ ] Améliorer la stabilité et la compatibilité.
 
-## 🧪 Philosophie du développement
+## Avertissement et crédits
 
-ZXAMD privilégie les optimisations mesurables plutôt que les gains théoriques.
-
-Chaque amélioration doit être évaluée selon plusieurs critères :
-
-- Performances réelles.
-- Stabilité.
-- Utilisation de la mémoire.
-- Temps de traitement CPU/GPU.
-- Fidélité du rendu graphique.
-
-Les fonctionnalités expérimentales doivent rester identifiables et désactivables lorsqu'elles le permettent.
-
-## 📌 État du projet
-
-ZXAMD est un projet indépendant en développement actif.
-
-Les fonctionnalités, performances et niveaux de compatibilité peuvent évoluer au fil des expérimentations.
-
-Aucun résultat de benchmark ne sera annoncé sans mesure vérifiable.
-
-## ⚠️ Avertissement
-
-ZXAMD est un projet non officiel et indépendant.
+ZXAMD est un projet indépendant et non officiel.
 
 Il n'est ni développé, ni approuvé, ni affilié à Rockstar Games, Take-Two Interactive, Microsoft ou AMD.
 
@@ -91,11 +82,9 @@ Grand Theft Auto et Xbox sont des marques appartenant à leurs propriétaires re
 
 Ce dépôt ne contient pas et ne doit pas distribuer de fichiers propriétaires du jeu.
 
-## 👨‍💻 Auteur
+Ce projet respecte les licences et les droits des projets d'origine qu'il s'inspire.
 
-**Zxldrok**
-
-Développement, expérimentation et optimisation du projet ZXAMD.
+ZXAMD est développé par [Zxldrok](https://github.com/Zxldrok).
 
 ---
 
