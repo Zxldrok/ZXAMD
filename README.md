@@ -1,148 +1,91 @@
-# MISSION — REFONTE PROFESSIONNELLE DU README ZXAMD
+# ZXAMD
 
-Tu es un développeur expérimenté et spécialiste de la documentation open source, du design GitHub et de l'identité visuelle des projets technologiques.
+![Status](https://img.shields.io/badge/status-exp%C3%A9rimental-6f42c1)
 
-**Dépôt officiel :** https://github.com/Zxldrok/ZXAMD
+L'émulation, optimisée pour AMD.
 
-**Fichier à modifier :** `README.md`
+ZXAMD est un projet expérimental.
 
-Ton objectif est de transformer le README actuel en une présentation GitHub haut de gamme, minimaliste, élégante et techniquement crédible.
+Il traite l'émulation et l'optimisation des performances graphiques sur PC, avec une attention portée aux GPU AMD Radeon.
 
-## 1. DIRECTION ARTISTIQUE
+Son objectif est d'explorer des optimisations de gestion mémoire, de rendu graphique et de traitement des shaders.
 
-Créer une identité visuelle distinctive pour ZXAMD.
+Le projet est actuellement en développement.
 
-Style recherché :
-- Minimalisme technique et moderne.
-- Identité visuelle sombre.
-- Noir, anthracite et violet comme couleurs principales.
-- Mise en page équilibrée et aérée.
-- Hiérarchie typographique claire.
-- Titres courts et percutants.
-- Badges discrets et cohérents.
-- Utilisation maîtrisée des tableaux et séparateurs.
+## Présentation
 
-Inspiration : documentation de projets open source reconnus, logiciels graphiques et projets d'ingénierie GPU.
+ZXAMD porte un intérêt pour l'émulation et l'optimisation des performances graphiques sur PC.
 
-Éviter absolument :
-- Les emojis à répétition.
-- Les paragraphes interminables.
-- Les répétitions.
-- Les badges décoratifs inutiles.
-- Les slogans marketing exagérés.
-- Les effets visuels qui surchargent la page.
+L'attention est portée aux GPU AMD Radeon.
 
-## 2. EN-TÊTE
+Les axes principaux concernent :
 
-Créer un en-tête soigné comprenant :
+- la gestion mémoire ;
+- le rendu graphique ;
+- le traitement des shaders.
 
-- Nom ZXAMD clairement mis en valeur.
-- Une courte phrase d'accroche originale.
-- Une description technique en une ou deux phrases.
-- Quelques badges pertinents : statut, plateforme et licence uniquement si confirmés.
+## Objectifs techniques
 
-L'ensemble doit être immédiatement identifiable et professionnel.
-
-## 3. PRÉSENTATION DU PROJET
-
-Présenter clairement ZXAMD comme un projet expérimental indépendant consacré à l'émulation et à l'optimisation des performances graphiques sur PC, avec une spécialisation AMD Radeon.
-
-Mettre en avant ses domaines de recherche :
-
-- Gestion avancée de la mémoire GPU.
-- Optimisation des transferts mémoire.
-- Exploitation des mécanismes In-Place Memory.
-- Optimisation du rendu graphique.
-- Compilation et gestion des shaders.
+- Optimisation de la mémoire.
+- Utilisation in place des mémoires.
+- Gestion des ressources GPU.
+- Optimisation des shaders.
 - Synchronisation CPU/GPU.
-- Optimisations spécifiques à l'architecture AMD.
+- Optimisations spécifiques AMD.
 
-Ne présente jamais une piste de recherche comme une fonctionnalité terminée.
+## Configuration de développement
 
-## 4. ORGANISATION DU README
+| Composant | Configuration |
+| --- | --- |
+| Processeur | AMD Ryzen 5 7600X |
+| Carte graphique | AMD Radeon RX 9060 XT 16 Go |
+| Mémoire vive | 32 Go DDR5-6000 |
+| Système | Windows 11 Pro |
 
-Construire une documentation courte et structurée :
+La configuration ci-dessus constitue la plateforme de référence du projet. Elle n'est pas une configuration minimale.
 
-1. En-tête et identité ZXAMD.
-2. Présentation du projet.
-3. Objectifs techniques.
-4. Configuration de développement.
-5. État actuel du développement.
-6. Feuille de route.
-7. Avertissement et crédits.
+## État du développement
 
-Chaque section doit apporter une information différente. Supprimer les répétitions présentes dans le README actuel.
+Le projet est en développement actif.
 
-## 5. ÉTAT DU DÉVELOPPEMENT
+| Domaine | État |
+| --- | --- |
+| Optimisation mémoire | En développement |
+| In-Place Memory | Expérimental |
+| Gestion des ressources GPU | À approfondir |
+| Optimisation des shaders | À étudier |
+| Synchronisation CPU/GPU | À étudier |
+| Monitoring des performances | À développer |
+| ZXAMD Launcher | Prévu |
 
-Présenter les différents domaines dans un tableau lisible avec des statuts cohérents :
+Les fonctionnalités expérimentales sont en cours de développement.
 
-- En développement.
-- Expérimental.
-- À étudier.
-- Prévu.
+Les fonctionnalités prévues sont listées dans la feuille de route.
 
-Conserver uniquement les informations confirmées dans le README actuel ou dans les fichiers du projet.
+Aucune fonctionnalité expérimentale n'est présentée comme opérationnelle.
 
-Ne pas inventer de fonctionnalités, de résultats de benchmark ou de compatibilités.
+## Feuille de route
 
-## 6. IDENTITÉ VISUELLE
+- [ ] Stabiliser la gestion mémoire.
+- [ ] Finaliser les optimisations In-Place.
+- [ ] Réduire les transferts mémoire inutiles.
+- [ ] Étudier les optimisations spécifiques AMD.
+- [ ] Optimiser le pipeline de rendu.
 
-Créer une présentation qui donne envie de découvrir le projet.
+## Avertissement et crédits
 
-Si pertinent, prévoir :
-- Un logo ZXAMD minimaliste.
-- Une bannière sobre.
-- Des badges personnalisés.
-- Des séparateurs visuels discrets.
+ZXAMD est un projet indépendant et non officiel.
 
-Ne crée pas de liens vers des images inexistantes. Si tu ajoutes des ressources locales, crée-les uniquement dans un dossier dédié et vérifie leur fonctionnement.
+Il n'est ni développé, ni approuvé, ni affilié à Rockstar Games, Take-Two Interactive, Microsoft ou AMD.
 
-Ne transforme pas le README en page publicitaire.
+Grand Theft Auto et Xbox sont des marques appartenant à leurs propriétaires respectifs.
 
-## 7. CONFIGURATION MATÉRIELLE
+Ce dépôt ne contient pas et ne doit pas distribuer de fichiers propriétaires du jeu.
 
-Conserver exactement les informations confirmées :
+Ce projet respecte les licences et les droits des projets d'origine qu'il s'inspire.
 
-- AMD Ryzen 5 7600X.
-- AMD Radeon RX 9060 XT 16 Go.
-- 32 Go DDR5-6000.
-- Windows 11 Pro.
+ZXAMD est développé par [Zxldrok](https://github.com/Zxldrok).
 
-Préciser qu'il s'agit de la configuration de référence utilisée pour le développement et les tests.
+---
 
-## 8. QUALITÉ TECHNIQUE
-
-- Français irréprochable.
-- Terminologie technique cohérente.
-- Phrases concises.
-- Markdown propre.
-- Compatible avec le rendu GitHub.
-- Liens vérifiés.
-- Aucun contenu fictif.
-- Aucune licence inventée.
-- Aucun faux badge.
-- Aucun benchmark non vérifié.
-
-Conserver l'avertissement concernant l'indépendance du projet et les marques tierces.
-
-## 9. CONSIGNES D'EXÉCUTION
-
-1. Analyse le README actuel.
-2. Identifie ses répétitions et ses faiblesses.
-3. Réalise directement une refonte complète.
-4. Vérifie le rendu Markdown et les liens.
-5. Vérifie l'exactitude de toutes les informations.
-
-**CONTRAINTES ABSOLUES :**
-- Modifie uniquement `README.md`.
-- Ne touche pas au moteur.
-- Ne crée pas de fichiers inutiles.
-- Ne fais aucun commit ni push.
-- Ne modifie pas les paramètres du dépôt.
-
-## RÉSULTAT ATTENDU
-
-Un README digne d'un projet open source professionnel : épuré, immédiatement compréhensible, visuellement cohérent et techniquement crédible.
-
-La sobriété et la qualité d'exécution priment sur la quantité de contenu.
+*ZXAMD — Exploiter davantage le potentiel des GPU AMD.*
