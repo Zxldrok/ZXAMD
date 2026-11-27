@@ -1,37 +1,44 @@
 # ZXAMD
 
-![Status](https://img.shields.io/badge/status-exp%C3%A9rimental-6f42c1)
+![Status](https://img.shields.io/badge/status/exp%C3%A9rimental/6f42c1)
+![GPU](https://img.shields.io/badge/GPU-AMD%20Radeon/6f42c1)
 
 L'émulation, optimisée pour AMD.
 
 ZXAMD est un projet expérimental.
 
-Il traite l'émulation et l'optimisation des performances graphiques sur PC, avec une attention portée aux GPU AMD Radeon.
+Il s'intéresse à l'émulation et à l'optimisation des performances graphiques sur PC, au profit des GPU AMD Radeon.
 
-Son objectif est d'explorer des optimisations de gestion mémoire, de rendu graphique et de traitement des shaders.
+Son objectif : exploiter davantage le potentiel du matériel AMD.
 
 Le projet est actuellement en développement.
 
 ## Présentation
 
-ZXAMD porte un intérêt pour l'émulation et l'optimisation des performances graphiques sur PC.
+ZXAMD s'adresse à l'émulation sur PC.
 
-L'attention est portée aux GPU AMD Radeon.
+La spécialisation porte sur les GPU AMD Radeon.
 
-Les axes principaux concernent :
+Les axes de recherche concernent :
 
-- la gestion mémoire ;
-- le rendu graphique ;
-- le traitement des shaders.
+- la gestion avancée de la mémoire GPU ;
+- l'optimisation des transferts mémoire ;
+- l'exploitation des mécanismes In-Place Memory ;
+- l'optimisation du rendu graphique.
+
+Les axes complémentaires portent sur les shaders, la synchronisation CPU/GPU et les optimisations propres à l'architecture AMD.
+
+Aucun axe n'est aujourd'hui une fonctionnalité opérationnelle.
 
 ## Objectifs techniques
 
 - Optimisation de la mémoire.
+- Optimisation des transferts mémoire.
 - Utilisation in place des mémoires.
-- Gestion des ressources GPU.
-- Optimisation des shaders.
+- Optimisation du rendu graphique.
+- Compilation et gestion des shaders.
 - Synchronisation CPU/GPU.
-- Optimisations spécifiques AMD.
+- Optimisations propres à l'architecture AMD.
 
 ## Configuration de développement
 
@@ -42,35 +49,31 @@ Les axes principaux concernent :
 | Mémoire vive | 32 Go DDR5-6000 |
 | Système | Windows 11 Pro |
 
-La configuration ci-dessus constitue la plateforme de référence du projet. Elle n'est pas une configuration minimale.
+Il s'agit de la configuration de référence du projet, utilisée pour le développement et les tests. Elle n'est pas une configuration minimale.
 
-## État du développement
+## État actuel du développement
 
 Le projet est en développement actif.
 
 | Domaine | État |
 | --- | --- |
-| Optimisation mémoire | En développement |
+| Gestion de la mémoire | En développement |
 | In-Place Memory | Expérimental |
-| Gestion des ressources GPU | À approfondir |
-| Optimisation des shaders | À étudier |
+| Optimisation du rendu graphique | En développement |
+| Compilation et gestion des shaders | À étudier |
 | Synchronisation CPU/GPU | À étudier |
-| Monitoring des performances | À développer |
+| Monitoring des performances | Prévu |
 | ZXAMD Launcher | Prévu |
 
-Les fonctionnalités expérimentales sont en cours de développement.
-
-Les fonctionnalités prévues sont listées dans la feuille de route.
-
-Aucune fonctionnalité expérimentale n'est présentée comme opérationnelle.
+Les fonctionnalités expérimentales en cours relèvent du domaine expérimental. Les fonctionnalités prévues sont listées dans la feuille de route.
 
 ## Feuille de route
 
-- [ ] Stabiliser la gestion mémoire.
-- [ ] Finaliser les optimisations In-Place.
-- [ ] Réduire les transferts mémoire inutiles.
-- [ ] Étudier les optimisations spécifiques AMD.
-- [ ] Optimiser le pipeline de rendu.
+- Stabiliser la gestion mémoire.
+- Finaliser les optimisations In-Place.
+- Réduire les transferts mémoire inutiles.
+- Étudier les optimisations propres à l'architecture AMD.
+- Optimiser le pipeline de rendu.
 
 ## Avertissement et crédits
 
